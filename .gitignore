@@ -166,6 +166,7 @@ model_cache/
 /.DS_Store
 
 # Ignore Chroma vector database
+*_db/
 vector_db/
 products_vectorstore/
 
